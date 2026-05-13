@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Github__get_file_contents",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/chat_page.dart\" -o /tmp/b4b4_chat_page.dart)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/dashboard_page.dart\" -o /tmp/b4b4_dashboard_page.dart)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/vital_input_page.dart\" -o /tmp/b4b4_vital_input_page.dart)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/splash_page.dart\" -o /tmp/b4b4_splash_page.dart)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/tablet_home_shell.dart\" -o /tmp/b4b4_tablet_home_shell.dart)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/main.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/splash_page.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/navigation/app_section.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/widgets/emergency_navigation_bar.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/models/hospital_status.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/tablet_home_shell.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/chat_page.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/state/dispatch_flow_store.dart\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/SilentDraft/b4b4/main/lib/ui/pages/dashboard_page.dart\")",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter build *)",
+      "Bash(flutter test *)",
+      "Bash(flutter doctor *)",
+      "Bash(flutter devices *)"
+    ]
+  }
+}
